@@ -9,10 +9,10 @@
 </p>
 
 <p align="center">
-  <a href="https://ihaveaplanfoundation.com/"><img src="https://img.shields.io/badge/Website-ihaveaplanfoundation.com-047857?style=for-the-badge" alt="Website" /></a>
-  <a href="https://ihaveaplanfoundation.com/projects"><img src="https://img.shields.io/badge/Projects-Explore-15803D?style=for-the-badge" alt="Projects" /></a>
-  <a href="https://ihaveaplanfoundation.com/volunteer"><img src="https://img.shields.io/badge/Volunteer-Join_Us-1D4ED8?style=for-the-badge" alt="Volunteer" /></a>
-  <a href="https://ihaveaplanfoundation.com/donate"><img src="https://img.shields.io/badge/Donate-Support-DC2626?style=for-the-badge" alt="Donate" /></a>
+  <a href="https://ihaveaplanfoundation.com/"><img src="../assets/badges/website.svg" alt="Website" /></a>
+  <a href="https://ihaveaplanfoundation.com/projects"><img src="../assets/badges/projects.svg" alt="Projects" /></a>
+  <a href="https://ihaveaplanfoundation.com/volunteer"><img src="../assets/badges/volunteer.svg" alt="Volunteer" /></a>
+  <a href="https://ihaveaplanfoundation.com/donate"><img src="../assets/badges/donate.svg" alt="Donate" /></a>
 </p>
 
 ---
@@ -36,16 +36,18 @@
 
 ## Tech Stack
 
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![React Native](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white)
-![Inertia.js](https://img.shields.io/badge/Inertia.js-9553E9?style=flat-square&logo=inertia&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwindcss&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+<p>
+  <img src="../assets/badges/laravel.svg" alt="Laravel" />
+  <img src="../assets/badges/php.svg" alt="PHP" />
+  <img src="../assets/badges/nestjs.svg" alt="NestJS" />
+  <img src="../assets/badges/react.svg" alt="React" />
+  <img src="../assets/badges/expo.svg" alt="Expo" />
+  <img src="../assets/badges/inertia.svg" alt="Inertia.js" />
+  <img src="../assets/badges/tailwind.svg" alt="Tailwind CSS" />
+  <img src="../assets/badges/postgresql.svg" alt="PostgreSQL" />
+  <img src="../assets/badges/redis.svg" alt="Redis" />
+  <img src="../assets/badges/docker.svg" alt="Docker" />
+</p>
 
 ---
 
