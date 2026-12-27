@@ -7,7 +7,7 @@ This repository holds organization-wide community health files, GitHub profile c
 | Path | Purpose |
 | :--- | :--- |
 | [`profile/README.md`](./profile/README.md) | Public GitHub organization profile README |
-| [`assets/home-hero.png`](./assets/home-hero.png) | Organization hero banner used in the profile README |
+| [`assets/org-profile.png`](./assets/org-profile.png) | Official organization profile image used in the profile README |
 | [`CONTRIBUTING.md`](./CONTRIBUTING.md) | Default contributor workflow and commit conventions |
 | [`SECURITY.md`](./SECURITY.md) | Responsible vulnerability disclosure policy |
 | [`PULL_REQUEST_TEMPLATE.md`](./PULL_REQUEST_TEMPLATE.md) | Shared pull request template across org repos |

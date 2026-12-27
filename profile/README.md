@@ -1,93 +1,54 @@
 <p align="center">
-  <img src="../assets/home-hero.png" alt="I Have A Plan Foundation Banner" width="100%" />
+  <img src="../assets/org-profile.png" alt="I Have a Plan Foundation" width="140" />
 </p>
 
-<h1 align="center">🎗️ I Have A Plan Foundation</h1>
+<h1 align="center">I Have a Plan Foundation</h1>
 
 <p align="center">
-  <strong>Sharing impact with the public · Building technology for positive social change</strong>
+  <strong>From Vision to Reality</strong>
 </p>
 
 <p align="center">
-  <a href="https://ihaveaplanfoundation.com/"><img src="https://img.shields.io/badge/Website-ihaveaplanfoundation.com-0E7490?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
-  <a href="https://ihaveaplanfoundation.com/projects"><img src="https://img.shields.io/badge/Explore-Projects-15803D?style=for-the-badge&logo=github&logoColor=white" alt="Projects" /></a>
-  <a href="https://ihaveaplanfoundation.com/volunteer"><img src="https://img.shields.io/badge/Join-Volunteer-2563EB?style=for-the-badge&logo=handshake&logoColor=white" alt="Volunteer" /></a>
-  <a href="https://ihaveaplanfoundation.com/donate"><img src="https://img.shields.io/badge/Support-Donate-DC2626?style=for-the-badge&logo=heart&logoColor=white" alt="Donate" /></a>
+  <a href="https://ihaveaplanfoundation.com/"><img src="https://img.shields.io/badge/Website-ihaveaplanfoundation.com-047857?style=for-the-badge" alt="Website" /></a>
+  <a href="https://ihaveaplanfoundation.com/projects"><img src="https://img.shields.io/badge/Projects-Explore-15803D?style=for-the-badge" alt="Projects" /></a>
+  <a href="https://ihaveaplanfoundation.com/volunteer"><img src="https://img.shields.io/badge/Volunteer-Join_Us-1D4ED8?style=for-the-badge" alt="Volunteer" /></a>
+  <a href="https://ihaveaplanfoundation.com/donate"><img src="https://img.shields.io/badge/Donate-Support-DC2626?style=for-the-badge" alt="Donate" /></a>
 </p>
 
 ---
 
-## 📖 About Us
+**I Have a Plan Foundation** is a non-political, voluntary, and charitable organization building open platforms and digital tools that drive measurable positive change in society.
 
-**I Have A Plan Foundation** is a non-political, voluntary, and charitable organization dedicated to building an open platform where ideas flourish, constructive dialogue thrives, and measurable positive impact reaches communities.
+## Repositories
 
-Our GitHub organization powers both the foundation's official web platform and the **MyTree** ecosystem — connecting donors, planters, nurseries, partners, and administrators through transparent, modern software.
-
----
-
-## 🗺️ Quick Links
-
-| Area | Links |
-| :--- | :--- |
-| **🌐 Public Website** | [Home](https://ihaveaplanfoundation.com/) · [Focus Areas](https://ihaveaplanfoundation.com/focus) · [Projects](https://ihaveaplanfoundation.com/projects) · [Gallery](https://ihaveaplanfoundation.com/gallery) · [Blog & Updates](https://ihaveaplanfoundation.com/blog) |
-| **🤝 Get Involved** | [About Us](https://ihaveaplanfoundation.com/about) · [Volunteer](https://ihaveaplanfoundation.com/volunteer) · [Donate](https://ihaveaplanfoundation.com/donate) · [Sponsor](https://ihaveaplanfoundation.com/sponsor) · [Contact](https://ihaveaplanfoundation.com/contact) |
-| **🔐 Operations Portal** | [Login](https://ihaveaplanfoundation.com/login) · [Dashboard](https://ihaveaplanfoundation.com/dashboard) · [Volunteers](https://ihaveaplanfoundation.com/dashboard/volunteers) · [Donations](https://ihaveaplanfoundation.com/dashboard/donations) |
-
----
-
-## 🧩 Ecosystem Repositories
-
-### Foundation Core Platform
 | Repository | Description |
 | :--- | :--- |
-| **[`ihaveaplanfoundation`](https://github.com/ihaveaplanfoundation/ihaveaplanfoundation)** | Official web platform & operations portal (Laravel + Inertia.js + React) for public outreach, volunteers, donations, media, and content management. |
+| [`ihaveaplanfoundation`](https://github.com/ihaveaplanfoundation/ihaveaplanfoundation) | Official web platform and operations portal |
+| [`mytree-web-app`](https://github.com/ihaveaplanfoundation/mytree-web-app) | Public platform for discovering MyTree and registering trees |
+| [`mytree-app`](https://github.com/ihaveaplanfoundation/mytree-app) | Bangladesh tree-planting mobile app (Expo / React Native) |
+| [`mytree-backend`](https://github.com/ihaveaplanfoundation/mytree-backend) | NestJS API and background workers for MyTree |
+| [`mytree-admin`](https://github.com/ihaveaplanfoundation/mytree-admin) | Admin workspace for accounts, trees, and review workflows |
+| [`mytree-partner`](https://github.com/ihaveaplanfoundation/mytree-partner) | Portal for government offices and partner organizations |
+| [`mytree-nursery`](https://github.com/ihaveaplanfoundation/mytree-nursery) | Nursery portal for orders, QR labels, inventory, and billing |
+| [`mytree-planter`](https://github.com/ihaveaplanfoundation/mytree-planter) | Mobile-first workspace for field planting jobs and evidence |
+| [`mytree-media`](https://github.com/ihaveaplanfoundation/mytree-media) | Dedicated image, video, and PDF media server |
+| [`mytree-docs`](https://github.com/ihaveaplanfoundation/mytree-docs) | SRS, API reference, timeline, and project documentation |
 
-### 🌳 MyTree Ecosystem
-| Repository | Role |
-| :--- | :--- |
-| **[`mytree-web-app`](https://github.com/ihaveaplanfoundation/mytree-web-app)** | Public web application for MyTree |
-| **[`mytree-app`](https://github.com/ihaveaplanfoundation/mytree-app)** | Mobile / client application |
-| **[`mytree-admin`](https://github.com/ihaveaplanfoundation/mytree-admin)** | Administration dashboard |
-| **[`mytree-backend`](https://github.com/ihaveaplanfoundation/mytree-backend)** | Core backend API & services |
-| **[`mytree-partner`](https://github.com/ihaveaplanfoundation/mytree-partner)** | Partner portal |
-| **[`mytree-nursery`](https://github.com/ihaveaplanfoundation/mytree-nursery)** | Nursery operations portal |
-| **[`mytree-planter`](https://github.com/ihaveaplanfoundation/mytree-planter)** | Field planter application |
-| **[`mytree-media`](https://github.com/ihaveaplanfoundation/mytree-media)** | Media assets & processing |
-| **[`mytree-docs`](https://github.com/ihaveaplanfoundation/mytree-docs)** | Documentation & architecture specs |
+## Tech Stack
 
----
-
-## 🛠️ Tech Stack
-
-**Backend & Data**
-<br />
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-
-**Frontend & UI**
-<br />
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Inertia.js](https://img.shields.io/badge/Inertia.js-9553E9?style=for-the-badge&logo=inertia&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-000000?style=for-the-badge&logo=shadcnui&logoColor=white)
-
-**Infrastructure & Tooling**
-<br />
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![MinIO](https://img.shields.io/badge/MinIO-C72C48?style=for-the-badge&logo=minio&logoColor=white)
-![Bun](https://img.shields.io/badge/Bun-000000?style=for-the-badge&logo=bun&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![React Native](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white)
+![Inertia.js](https://img.shields.io/badge/Inertia.js-9553E9?style=flat-square&logo=inertia&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwindcss&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
 ---
-
-## 🤝 Contributing & Governance
-
-- Read our **[Contributing Guide](../CONTRIBUTING.md)** before opening a pull request.
-- Default branches are protected — direct pushes and force pushes are disabled; all changes go through **Pull Requests**.
-- Found a security issue? Please review our **[Security Policy](../SECURITY.md)** before disclosing publicly.
 
 <p align="center">
-  <sub>Built with care by volunteers & engineers of <strong>I Have A Plan Foundation</strong> · <a href="https://ihaveaplanfoundation.com/">ihaveaplanfoundation.com</a></sub>
+  <a href="../CONTRIBUTING.md">Contributing</a> · <a href="../SECURITY.md">Security</a> · <a href="https://ihaveaplanfoundation.com/contact">Contact</a>
 </p>
